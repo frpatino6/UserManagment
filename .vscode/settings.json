@@ -1,0 +1,98 @@
+{
+    // Configuración para Dart y Flutter
+    "dart.flutterSdkPath": null,
+    "dart.sdkPath": null,
+    "dart.enableSdkFormatter": true,
+    "dart.lineLength": 80,
+    "dart.insertArgumentPlaceholders": false,
+    "dart.completeFunctionCalls": true,
+    "dart.showTodos": true,
+    "dart.runPubGetOnPubspecChanges": true,
+    "dart.warnWhenEditingFilesOutsideWorkspace": true,
+    "dart.analysisExcludedFolders": [
+        "build",
+        ".dart_tool"
+    ],
+    // Configuración de Flutter
+    "dart.flutterCreateAndroidLanguage": "kotlin",
+    "dart.flutterCreateIOSLanguage": "swift",
+    "dart.flutterCreateOffline": false,
+    "dart.flutterCreateOrganization": "",
+    "dart.flutterHotReloadOnSave": "manual",
+    "dart.flutterHotRestartOnSave": "never",
+    // Configuración del editor para mejor experiencia
+    "editor.formatOnSave": true,
+    "editor.formatOnType": true,
+    "editor.codeActionsOnSave": {
+        "source.fixAll": "explicit",
+        "source.organizeImports": "explicit"
+    },
+    "editor.rulers": [
+        80
+    ],
+    "editor.wordWrap": "wordWrapColumn",
+    "editor.wordWrapColumn": 80,
+    "editor.bracketPairColorization.enabled": true,
+    "editor.guides.bracketPairs": true,
+    // Configuración de archivos Dart
+    "[dart]": {
+        "editor.formatOnSave": true,
+        "editor.formatOnType": true,
+        "editor.rulers": [
+            80
+        ],
+        "editor.selectionHighlight": false,
+        "editor.suggest.snippetsPreventQuickSuggestions": false,
+        "editor.suggestSelection": "first",
+        "editor.tabCompletion": "onlySnippets",
+        "editor.wordBasedSuggestions": "off"
+    },
+    // Configuración de archivos YAML
+    "[yaml]": {
+        "editor.insertSpaces": true,
+        "editor.tabSize": 2,
+        "editor.autoIndent": "advanced"
+    },
+    // Configuración de archivos JSON
+    "[json]": {
+        "editor.defaultFormatter": "vscode.json-language-features"
+    },
+    // Configuración de archivos Markdown
+    "[markdown]": {
+        "editor.wordWrap": "on",
+        "editor.quickSuggestions": {
+            "comments": "off",
+            "strings": "off",
+            "other": "off"
+        }
+    },
+    // Configuración de problemas (errores y warnings)
+    "problems.decorations.enabled": true,
+    "problems.showCurrentInStatus": true,
+    // Configuración de terminal
+    "terminal.integrated.defaultProfile.linux": "bash",
+    "terminal.integrated.cwd": "${workspaceFolder}",
+    // Configuración de archivos a excluir
+    "files.exclude": {
+        "**/.dart_tool": true,
+        "**/.packages": true,
+        "**/build": true,
+        "**/.flutter-plugins": true,
+        "**/.flutter-plugins-dependencies": true,
+        "**/.metadata": true,
+        "**/ios/Flutter/flutter_export_environment.sh": true,
+        "**/web/favicon.png": true
+    },
+    // Configuración de búsqueda
+    "search.exclude": {
+        "**/build": true,
+        "**/.dart_tool": true,
+        "**/.packages": true
+    },
+    // Configuración de watchers de archivos
+    "files.watcherExclude": {
+        "**/build/**": true,
+        "**/.dart_tool/**": true,
+        "**/.packages": true
+    }
+}

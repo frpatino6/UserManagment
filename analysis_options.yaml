@@ -1,0 +1,111 @@
+# This file configures the analyzer, which statically analyzes Dart code to
+# check for errors, warnings, and lints.
+#
+# The issues identified by the analyzer are surfaced in the UI of Dart-enabled
+# IDEs (https://dart.dev/tools#ides-and-editors). The analyzer can also be
+# invoked from the command line by running `flutter analyze`.
+
+# The following line activates a set of recommended lints for Flutter apps,
+# packages, and plugins designed to encourage good coding practices.
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  # The lint rules applied to this project can be customized in the
+  # section below to disable rules from the `package:flutter_lints/flutter.yaml`
+  # included above or to enable additional rules. A list of all available lints
+  # and their documentation is published at https://dart.dev/lints.
+  #
+  # Instead of disabling a lint rule for the entire project in the
+  # section below, it can also be suppressed for a single line of code
+  # or a specific dart file by using the `// ignore: name_of_lint` and
+  # `// ignore_for_file: name_of_lint` syntax on the line or in the file
+  # producing the lint.
+  rules:
+    # Errores y warnings importantes
+    avoid_print: true  # Evita usar print() en producción
+    prefer_single_quotes: true  # Usa comillas simples
+    prefer_const_constructors: true  # Usa const cuando sea posible
+    prefer_const_literals_to_create_immutables: true
+    prefer_const_declarations: true
+    
+    # Estilo de código
+    prefer_final_locals: true  # Usa final para variables locales que no cambian
+    prefer_final_fields: true  # Usa final para campos que no cambian
+    prefer_final_in_for_each: true
+    unnecessary_const: true  # Remueve const innecesario
+    unnecessary_new: true  # Remueve new innecesario
+    
+    # Buenas prácticas
+    always_declare_return_types: true  # Declara tipos de retorno explícitamente
+    avoid_dynamic_calls: true  # Evita llamadas dinámicas
+    avoid_empty_else: true  # Evita else vacío
+    avoid_function_literals_in_foreach_calls: true
+    avoid_relative_lib_imports: true  # Usa imports absolutos
+    avoid_slow_async_io: true
+    avoid_unused_constructor_parameters: true
+    cancel_subscriptions: true  # Cancela subscriptions
+    close_sinks: true  # Cierra sinks
+    comment_references: true  # Referencias en comentarios válidas
+    constant_identifier_names: true  # Nombres de constantes en UPPER_CASE
+    control_flow_in_finally: true
+    empty_statements: true  # Evita statements vacíos
+    hash_and_equals: true  # Implementa hashCode si implementas operator==
+    invariant_booleans: true  # Evita condiciones siempre true/false
+    iterable_contains_unrelated_type: true
+    list_remove_unrelated_type: true
+    no_adjacent_strings_in_list: true
+    no_duplicate_case_values: true
+    only_throw_errors: true  # Solo lanza objetos que implementen Error
+    prefer_adjacent_string_concatenation: true
+    prefer_collection_literals: true
+    prefer_conditional_assignment: true
+    prefer_contains: true
+    prefer_for_elements_to_map_fromIterable: true
+    prefer_function_declarations_over_variables: true
+    prefer_if_elements_to_conditional_expressions: true
+    prefer_if_null_operators: true
+    prefer_initializing_formals: true
+    prefer_inlined_adds: true
+    prefer_interpolation_to_compose_strings: true
+    prefer_is_empty: true
+    prefer_is_not_empty: true
+    prefer_is_not_operator: true
+    prefer_iterable_whereType: true
+    prefer_null_aware_operators: true
+    prefer_spread_collections: true
+    prefer_typing_uninitialized_variables: true
+    recursive_getters: true
+    slash_for_doc_comments: true
+    sort_child_properties_last: true
+    sort_constructors_first: true
+    sort_unnamed_constructors_first: true
+    type_annotate_public_apis: true
+    type_init_formals: true
+    unawaited_futures: true  # Marca futures no esperados
+    unnecessary_await_in_return: true
+    unnecessary_brace_in_string_interps: true
+    unnecessary_getters_setters: true
+    unnecessary_lambdas: true
+    unnecessary_null_aware_assignments: true
+    unnecessary_null_in_if_null_operators: true
+    unnecessary_overrides: true
+    unnecessary_parenthesis: true
+    unnecessary_raw_strings: true
+    unnecessary_string_escapes: true
+    unnecessary_string_interpolations: true
+    unnecessary_this: true
+    unrelated_type_equality_checks: true
+    use_full_hex_values_for_flutter_colors: true
+    use_function_type_syntax_for_parameters: true
+    use_is_even_rather_than_modulo: true
+    use_key_in_widget_constructors: true
+    use_named_constants: true
+    use_raw_strings: true
+    use_setters_to_change_properties: true
+    use_string_buffers: true
+    use_to_and_as_if_applicable: true
+    valid_regexps: true
+    void_checks: true
+
+# Additional information about this file can be found at
+# https://dart.dev/guides/language/analysis-options

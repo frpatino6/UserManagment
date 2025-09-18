@@ -1,0 +1,27 @@
+{
+    "recommendations": [
+        // Extensiones esenciales para Flutter y Dart
+        "dart-code.dart-code",
+        "dart-code.flutter",
+        // Extensiones para mejor experiencia de desarrollo
+        "usernamehw.errorlens",
+        "coenraads.bracket-pair-colorizer-2",
+        "localizely.flutter-intl",
+        "marcelovelasquez.flutter-tree",
+        "jeroen-meijer.pubspec-assist",
+        // Extensiones adicionales útiles
+        "ms-vscode.vscode-json",
+        "redhat.vscode-yaml",
+        "ms-vscode.vscode-typescript-next",
+        "bradlc.vscode-tailwindcss",
+        "esbenp.prettier-vscode",
+        // Extensiones para Git
+        "eamodio.gitlens",
+        "mhutchie.git-graph",
+        // Extensiones para productividad
+        "ms-vscode.vscode-thunder-client",
+        "humao.rest-client",
+        "formulahendry.auto-rename-tag",
+        "christian-kohler.path-intellisense"
+    ]
+}
